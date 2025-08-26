@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Username & Password Security Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🔐 Username & Password Security Analyzer</h2>
+
+    <label>Username</label>
+    <input type="text" id="username" placeholder="Enter username">
+
+    <label>Password</label>
+    <div class="password-box">
+      <input type="password" id="password" placeholder="Enter password">
+      
+      <button id="toggle">Show</button>
+    </div>
+
+    <div class="buttons">
+      <button id="gen">Generate Strong Password</button>
+      <button id="clear">Clear</button>
+    </div>
+
+    <div class="result">
+      <p><strong>Score:</strong> <span id="scoreText">0 / 100</span></p>
+      <div class="progress"><div id="bar"></div></div>
+      <p><strong>Entropy:</strong> <span id="entropy">—</span> bits</p>
+      <p><strong>Character Pool:</strong> <span id="pool">—</span></p>
+      <p><strong>Estimated Crack Time:</strong> <span id="crack">—</span></p>
+      <div id="tags"></div>
+      <ul id="issues"></ul>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
